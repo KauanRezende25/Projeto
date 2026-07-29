@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Holtwood+One+SC&family=Homenaje&display=swap');
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root
+{
+    --vermelho:#FF261F;
+    --verde:#5BD15B;
+    --preto: #343434;
+    --branco: #F5F5F5;
+}
+
+.totalUtil
+{
+    background-color: #ED1E1E;
+    width: 100vw;
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.escritaUtil {
+    margin-top: 4.2vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-left: 20vw;
+}
+
+.escritaUtil h1{
+    font-size: 4.2vw;
+    color: beige;
+    font-weight: bold;
+    line-height: 4.2vw;
+}
+
+.escritaUtil p{
+    font-size: 1.4vw;
+    color: beige;
+    width: 25vw;
+    margin-top: 3vw;
+    line-height: 2vw;
+}
+
+.imagemUtil {
+    margin-right: 10vw;
+}
+
+.imagemUtil img{
+    width: 38vw;
+}
