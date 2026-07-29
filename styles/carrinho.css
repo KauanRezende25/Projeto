@@ -4,3 +4,71 @@
     padding: 0;
     margin: 0;
 }
+:root
+{
+    --vermelho:#FF261F;
+    --verde:#5BD15B;
+    --preto: #343434;
+    --branco: #F5F5F5;
+    --cinza-claro: #CFCFCF;
+}
+bodyp
+{
+    overflow-x: hidden;
+}
+.itenscarrinhop
+{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    row-gap: 2rem;
+}
+.totalcarrinho
+{
+    min-height: 55vh;
+}
+.titulocarrinho
+{
+    font-size: 2.1rem;
+    font-weight: bold;
+    font-family: 'Homenaje', sans-serif;
+    color: var(--vermelho);
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    margin-left: 6rem;
+}
+.areatotal
+{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    justify-items: center;
+    align-items: center;
+    background-color: var(--vermelho);
+    min-width: none;
+    color: var(--branco);
+    height: 4rem;
+    margin-top: 8.9rem;
+    
+}
+.botaofinalizar
+{
+    border: none;
+    background-color: var(--verde);
+    border-radius: 10px;
+    color: var(--branco);
+    width: 12rem;
+    height: 2rem;
+    font-size: 1.3rem;
+}
+.total
+{
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-top: 1rem;
+}
+.areaescritatotal
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 4rem;
+}

@@ -12,8 +12,26 @@
 <body>
     <?php 
         include_once('link.php');
-        include_once('../template/header.php'); 
+        include_once('../template/header.php');
+
     ?>
+    <div class="totalcarrinho">
+        <h1 class="titulocarrinho">Produtos adicionados no carrinho:</h1>
+        <div class="itenscarrinho">
+            <?php
+                include('../template/itemcarrinho.php');
+               
+                
+            ?>
+        </div>
+    </div>
+
+    <div class="areatotal">
+        <div class="areaescritatotal">
+            <p class="total">Total: R$255,60</p>
+        </div>
+        <button class='botaofinalizar' type="button"><i class="bi bi-bag-check-fill"></i>  Finalizar Pedido</button>
+    </div>
     
 </body>
 </html>
