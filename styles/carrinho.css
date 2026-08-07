@@ -12,15 +12,15 @@
     --branco: #F5F5F5;
     --cinza-claro: #CFCFCF;
 }
-bodyp
-{
-    overflow-x: hidden;
-}
-.itenscarrinhop
+
+.itenscarrinho
 {
     display: grid;
-    grid-template-columns: repeat(2,1fr);
+    grid-template-columns: repeat(4,20rem);
     row-gap: 2rem;
+    column-gap: 5rem;
+    margin-left: 6.4rem;
+    
 }
 .totalcarrinho
 {

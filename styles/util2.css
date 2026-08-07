@@ -1,55 +1,175 @@
 @import url('https://fonts.googleapis.com/css2?family=Holtwood+One+SC&family=Homenaje&display=swap');
+
 *
 {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
+
 :root
 {
-    --vermelho:#FF261F;
-    --verde:#5BD15B;
-    --preto: #343434;
+    --vermelho: #E01B1B;
+    --vermelho-escuro: #B21212;
+    --verde: #5BD15B;
+    --preto: #1A1A1A;
     --branco: #F5F5F5;
+}
+
+body
+{
+    overflow-x: hidden;
+    margin-bottom: 1rem;
 }
 
 .totalUtil
 {
-    background-color: #ED1E1E;
-    width: 100vw;
+    background-color: var(--vermelho);
+    width: 100%;
+    min-height: 70vh;
     display: flex;
     justify-content: space-between;
-    
+    align-items: stretch;
+    position: relative;
+    padding: 4rem 8vw;
 }
 
-.escritaUtil {
-    margin-top: 4.2vw;
+.totalUtil::after
+{
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 45vw;
+    height: 100%;
+    background: repeating-conic-gradient(
+        from 180deg at 100% 0%, 
+        var(--preto) 0deg 3deg, 
+        transparent 3deg 8deg
+    );
+    opacity: 0.85;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.escritaUtil
+{
     display: flex;
     flex-direction: column;
+    justify-content: center;
     align-items: center;
     text-align: center;
-    margin-left: 20vw;
+    width: 50%;
+    z-index: 2;
 }
 
-.escritaUtil h1{
-    font-size: 4.2vw;
-    color: beige;
-    font-weight: bold;
-    line-height: 4.2vw;
+.escritaUtil h1
+{
+    font-family: 'Holtwood One SC', serif;
+    font-size: 3.8vw;
+    color: var(--branco);
+    font-weight: 400;
+    line-height: 1.05;
+    text-transform: uppercase;
+    text-shadow: 
+        0.15vw 0.15vw 0 var(--preto),
+        0.30vw 0.30vw 0 var(--preto),
+        0.45vw 0.45vw 0 var(--preto),
+        0.60vw 0.60vw 0.8vw rgba(0, 0, 0, 0.4);
 }
 
-.escritaUtil p{
-    font-size: 1.4vw;
-    color: beige;
-    width: 25vw;
-    margin-top: 3vw;
-    line-height: 2vw;
+.escritaUtil p
+{
+    font-family: 'Homenaje', sans-serif;
+    font-size: 1.8vw;
+    color: var(--branco);
+    width: 28vw;
+    margin-top: 2rem;
+    line-height: 1.2;
+    letter-spacing: 0.05rem;
+    text-shadow: 0.1vw 0.1vw 0.2vw rgba(0, 0, 0, 0.5);
 }
 
-.imagemUtil {
-    margin-right: 10vw;
+.imagemUtil
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    position: relative;
+    z-index: 3;
 }
 
-.imagemUtil img{
-    width: 38vw;
+.imagemUtil img
+{
+    width: 100%;
+    max-width: 31vw; 
+    height: auto;
+    position: absolute;
+    bottom: -14rem;
+    filter: drop-shadow(0 20px 6px rgba(0, 0, 0, 0.5));
+    z-index: 4;
+}
+
+@media(max-width: 920px)
+{
+    .escritaUtil h1
+    {
+        font-size: 5vw;
+    }
+
+    .escritaUtil p
+    {
+        font-size: 2.5vw;
+        width: 40vw;
+    }
+
+    .imagemUtil img
+    {
+        max-width: 55vw;
+        bottom: -4rem;
+    }
+}
+
+@media(max-width: 720px)
+{
+    .totalUtil
+    {
+        flex-direction: column;
+        padding: 2rem 5vw;
+        min-height: auto;
+        margin-bottom: 15vw;
+    }
+
+    .escritaUtil, .imagemUtil
+    {
+        width: 100%;
+    }
+
+    .escritaUtil
+    {
+        margin-bottom: 3rem;
+    }
+
+    .escritaUtil h1
+    {
+        font-size: 10vw;
+    }
+
+    .escritaUtil p
+    {
+        font-size: 5vw;
+        width: 80vw;
+    }
+
+    .imagemUtil
+    {
+        height: 20rem;
+    }
+
+    .imagemUtil img
+    {
+        bottom: -5rem;
+        max-width: 80vw;
+    }
 }

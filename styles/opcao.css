@@ -4,23 +4,35 @@
     --verde:#5BD15B;
     --preto: #343434;
     --branco: #F5F5F5;
+    --vermelho-escuro: #800804;
 }
 .opcao
 {
     display: flex;
-    align-items: start;
-    justify-content: start;
+    align-items: center;
+    justify-content: center;
     flex-direction: column;
+    border: solid 2px #dfdfdf;
+    padding: 1rem;
+    border-radius: 10px;
+    height: auto;
+    min-height: 15rem;
+    gap: .5rem;
+    box-shadow: 0px 0px 10px #34343452;
 }
 .tituloopcao
 {
     font-size: 1.3rem;
     font-weight: bold;
+    color: var(--vermelho);
 }
 .descricaoproduto
 {
     height: auto;
     width: 11rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 .botaoescolher
 {
@@ -29,19 +41,20 @@
     border: none;
     border-radius: 15px;
     color: var(--branco);
-    width: 12rem;
+    width: 13rem;
     display: flex;
     justify-content: center;
     align-items: center;
+    gap: 0.5rem;
 }
-.imagemopcao
+.precoproduto
 {
-    width:auto;
-    height: 8rem;
-    border-radius: 10px;
-}
-.centralimagemopcao
-{
-    margin-bottom: 1rem;
-    margin-top: 1rem;
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    font-size: 1.3rem;
+    font-weight: bold;
+    width: 82%;
+    margin-top: -1rem;
+    margin-bottom: 0rem;
 }

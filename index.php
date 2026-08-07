@@ -25,6 +25,8 @@
                 include('./template/opcao.php');
                 include('./template/opcao.php');
                 include('./template/opcao.php');
+                include('./template/opcao.php');
+                include('./template/opcao.php');
             ?>
         </div>
     </div>

@@ -8,11 +8,9 @@
 <body>
     <div class="opcao">
         <h3 class="tituloopcao">Nome do Produto</h3>
-        <div class="centralimagemopcao">
-            <img src="<?php echo BASE;?>image/pizza-portuguesa.jpg" alt="" class="imagemopcao">
-        </div>
         <p class="descricaoproduto">Descrição do produto babadeiro</p>
-        <button type="button" class="botaoescolher">Adicionar ao carrinho</button>
+        <p class="precoproduto">R$43,90</p>
+        <button type="button" class="botaoescolher">Adicionar ao carrinho<i class="bi bi-cart4"></i></button>
     </div>
 </body>
 </html>

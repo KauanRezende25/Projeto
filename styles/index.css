@@ -16,11 +16,13 @@
 .opcoescardapio
 {
     display: grid;
-    grid-template-columns: repeat(3,1fr);
+    grid-template-columns: repeat(4,10rem);
     place-items: end;
-    row-gap: 3rem;
+    row-gap: 2rem;
     margin-bottom: 2rem;
-    column-gap: 50%;
+    column-gap: 30%;
+    
+
 }
 .cardapiocategoria
 {
@@ -38,53 +40,36 @@
     font-weight: bold;
     margin-bottom: 2rem;
     margin-top: 2rem;
+    margin-left: -5rem;
 }
 
-@media (max-width: 1300px)
+@media (max-width: 1370px)
 {
     .opcoescardapio
     {
-        column-gap: 35%;
+        grid-template-columns: repeat(3,10rem);
+        column-gap: 20vw;
     }
 }
-@media (max-width: 1100px)
+
+@media (max-width: 1000px)
 {
     .opcoescardapio
     {
-        column-gap: 25%;
+        column-gap: 15vw;
     }
 }
-@media (max-width: 970px)
-{
-    .opcoescardapio
-    {
-        column-gap: 15%;
-    }
-}
-@media (max-width: 850px)
+
+@media (max-width: 810px)
 {
     .opcoescardapio
     {
         grid-template-columns: repeat(2,1fr);
-        column-gap: 60%;
+        column-gap: 10vw;
     }
 }
-@media (max-width: 700px)
-{
-    .opcoescardapio
-    {
-        column-gap: 40%;
-    }
-}
-@media (max-width: 600px)
-{
-    .opcoescardapio
-    {
-        grid-template-columns: repeat(2,1fr);
-        column-gap: 20%;
-    }
-}
-@media (max-width: 520px)
+
+@media (max-width: 570px)
 {
     .opcoescardapio
     {

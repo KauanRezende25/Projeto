@@ -12,7 +12,7 @@
 <body>
     <?php 
         include_once('link.php');
-        include_once('../template/header.php');
+        include_once('../template/header2.php');
 
     ?>
     <div class="totalcarrinho">
@@ -20,8 +20,6 @@
         <div class="itenscarrinho">
             <?php
                 include('../template/itemcarrinho.php');
-               
-                
             ?>
         </div>
     </div>

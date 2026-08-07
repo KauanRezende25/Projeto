@@ -128,3 +128,10 @@
     font-size: 1.8rem;
     font-weight: bold;
 }
+.botoescarrinho
+{
+    display: flex;
+    flex-direction: column;
+    font-size: 1.2rem;
+    gap: 1rem;
+}
