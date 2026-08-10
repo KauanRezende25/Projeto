@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Homenaje&display=swap');
+*
+{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root
+{
+    --vermelho:#FF261F;
+    --verde:#5BD15B;
+    --preto: #343434;
+    --branco: #F5F5F5;
+}
+
+.reserva-body {
+    display: flex;
+    width: 100%;
+}
+
+.reserva-labels {
+    width: 50%;
+    margin: 7vw;
+}
+
+.reserva-imagem {
+    width: 50%;
+}
+
+.reserva-texto {
+    text-align: center;
+}
+
+.reserva-texto p {
+    max-width: 27vw;
+    margin: 0 auto;
+}
+
+.linha {
+    display: flex;
+    margin-top: 1vw;
+    gap: 1vw;
+    justify-content: center;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.campo label {
+    margin-bottom: 0.4vw;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+    width: 100%;
+    padding: 0.8vw 1vw;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    background-color: var(--branco);
+}
+
+.campo textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.botao-reserva {
+    display: block;
+    margin: 3vw auto 0;
+    padding: 0.8vw 2vw;
+    border: none;
+    border-radius: 8px;
+    background-color: #5BD15B;
+    color: black;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.2s;
+}

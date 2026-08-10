@@ -14,6 +14,7 @@
     <?php
         include_once("./link.php");
     ?>
+
     <main class="main">
         <div class="total">
             <img class="logo" src="../image/logo.png" alt="logo">

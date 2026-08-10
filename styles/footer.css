@@ -10,6 +10,7 @@
     color: #fff;
     padding: 22px 8%;
     width: 100%;
+    margin-top: 7vw;
 }
 
 .footer-container{
@@ -49,6 +50,11 @@
 .iconsContato a{
     color: #fff;
 }
+
+.footer-logo img{
+    max-width: 16vw; 
+}
+
 @media (max-width: 1070px)
 {
     .footer-container
