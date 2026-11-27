@@ -25,7 +25,7 @@ body
 
 .totalUtil
 {
-    background-color: var(--vermelho);
+    background-color: #E01B1B;
     width: 100%;
     min-height: 70vh;
     display: flex;

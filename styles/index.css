@@ -5,13 +5,7 @@
     margin: 0;
     box-sizing: border-box;
 }
-:root
-{
-    --vermelho:#FF261F;
-    --verde:#5BD15B;
-    --preto: #343434;
-    --branco: #F5F5F5;
-}
+
 .corpo-total{
     background-color: #f2ecda;
 }

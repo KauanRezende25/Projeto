@@ -1,0 +1,40 @@
+
+.corpo-contato {
+    background-color: #f2ecda;
+}
+.itens-contato {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.itens-contato h1 {
+    color: var(--vermelho);
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 2rem;
+    margin-top: 4rem;
+}
+
+.itens-contato p {
+    text-align: justify;
+    width: 50rem;
+}
+
+.iconesCt {
+    display: flex;
+    gap: 3rem;
+    justify-content: center;
+}
+
+.iconesCt i {
+    font-size: 4rem;
+
+}
+
+.iconesCt a {
+    display: flex;
+    flex-direction: column;
+    color: #2f912f;
+}
