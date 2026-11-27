@@ -9,7 +9,7 @@
 
     <section class="totalUtil">
         <div class="escritaUtil">
-            <h1>CONFIRA<br>NOSSO<br>MENU!</h1>
+            <h1>Confira nosso<br>menu!</h1>
             <p>Bordas recheadas, ingredientes frescos e combinações irresistíveis esperando por você!</p>
         </div>
         

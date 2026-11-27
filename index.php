@@ -10,31 +10,32 @@
     <title>Disabore Gourmet</title>
 </head>
 <body>
-    <?php
-        include_once('./view/link.php');
-        include_once('./template/header2.php');
-        include_once('./template/util2.php');
-    ?>
-    <div class="cardapiocategoria">
-        <h1 class="titulocardapio">PROMOÇÕES</h1>
-        <div class="opcoescardapio">
+    <div class="corpo-total">
             <?php
-                include('./template/opcao.php');
-                include('./template/opcao.php');
-                include('./template/opcao.php');
-                include('./template/opcao.php');
-                include('./template/opcao.php');
-                include('./template/opcao.php');
-                include('./template/opcao.php');
-                include('./template/opcao.php');
+                include_once('./view/link.php');
+                include_once('./template/header2.php');
+                include_once('./template/util2.php');
             ?>
-        </div>
-    </div>
+            <div class="cardapiocategoria">
+                <h1 class="titulocardapio">PROMOÇÕES</h1>
+                <div class="opcoescardapio">
+                    <?php
+                        include('./template/opcao.php');
+                        include('./template/opcao.php');
+                        include('./template/opcao.php');
+                        include('./template/opcao.php');
+                        include('./template/opcao.php');
+                        include('./template/opcao.php');
+                        include('./template/opcao.php');
+                        include('./template/opcao.php');
+                    ?>
+                </div>
+            </div>
 
-    <?php
-        include_once('./template/footer.php');
-    ?>
-   
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+            <?php
+                include_once('./template/footer.php');
+            ?>
+    </div>
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 </body>
 </html>

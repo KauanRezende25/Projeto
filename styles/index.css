@@ -12,18 +12,22 @@
     --preto: #343434;
     --branco: #F5F5F5;
 }
+.corpo-total{
+    background-color: #f2ecda;
+}
 
 .opcoescardapio
 {
     display: grid;
-    grid-template-columns: repeat(4,10rem);
-    place-items: end;
-    row-gap: 2rem;
+    grid-template-columns: repeat(4, 15rem);
+    justify-content: center;
+    justify-items: center;
+    row-gap: 3rem;
+    column-gap: 3rem;
     margin-bottom: 2rem;
-    column-gap: 30%;
-    
-
+    width: 100%;
 }
+
 .cardapiocategoria
 {
     display: grid;
@@ -39,7 +43,7 @@
     font-size: 2rem;
     font-weight: bold;
     margin-bottom: 2rem;
-    margin-top: 2rem;
+    margin-top: 4rem;
     margin-left: -5rem;
 }
 
@@ -47,8 +51,7 @@
 {
     .opcoescardapio
     {
-        grid-template-columns: repeat(3,10rem);
-        column-gap: 20vw;
+        grid-template-columns: repeat(3, 15rem);
     }
 }
 
@@ -56,16 +59,7 @@
 {
     .opcoescardapio
     {
-        column-gap: 15vw;
-    }
-}
-
-@media (max-width: 810px)
-{
-    .opcoescardapio
-    {
-        grid-template-columns: repeat(2,1fr);
-        column-gap: 10vw;
+        grid-template-columns: repeat(2, 15rem);
     }
 }
 
@@ -73,12 +67,11 @@
 {
     .opcoescardapio
     {
-        grid-template-columns: repeat(1,1fr);
-        column-gap: 0%;
+        grid-template-columns: repeat(1, 15rem);
     }
+
     .cardapiocategoria
     {
         place-items: center;
     }
-
 }

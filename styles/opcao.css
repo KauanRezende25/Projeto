@@ -8,6 +8,7 @@
 }
 .opcao
 {
+    background-color: #fefaee;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -33,6 +34,7 @@
     display: flex;
     justify-content: center;
     align-items: center;
+    text-align: center;
 }
 .botaoescolher
 {
@@ -50,7 +52,7 @@
 .precoproduto
 {
     display: flex;
-    justify-content: start;
+    justify-content: center;
     align-items: start;
     font-size: 1.3rem;
     font-weight: bold;
