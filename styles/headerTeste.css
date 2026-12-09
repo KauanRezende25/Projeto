@@ -1,0 +1,26 @@
+.headerTeste {
+    background-color: #800804;
+    display: flex;
+    flex-direction: column;
+}
+
+.logoH img {
+    justify-self: start;
+    width: 10rem;
+    margin-top: 0.5vw;
+}
+
+.parteUm {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    padding: 0 1.5rem;
+}
+
+.headerInf {
+    display: flex;
+    justify-content: space-between;
+    margin: 0 30rem;
+}
+

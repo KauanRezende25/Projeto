@@ -1,3 +1,11 @@
+:root
+{
+    --vermelho:#FF261F;
+    --verde:#5BD15B;
+    --preto: #343434;
+    --branco: #F5F5F5;
+}
+
 .headerTotal {
     background-color: #800804;
     display: grid;

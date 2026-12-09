@@ -59,10 +59,10 @@
                         </a>
                 </div>
             </div>
-            <?php
-                include_once('../template/footer.php');
-            ?>
         </div>
+        <?php
+            include_once('../template/footer.php');
+        ?>
     </div>
 </body>
 </html>

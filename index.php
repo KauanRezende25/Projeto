@@ -13,7 +13,7 @@
     <div class="corpo-total">
             <?php
                 include_once('./view/link.php');
-                include_once('./template/header2.php');
+                include_once('./template/headerTeste.php');
                 include_once('./template/util2.php');
             ?>
             <div class="cardapiocategoria">
