@@ -168,6 +168,8 @@
     padding-left: 1rem;
     width: 25rem;
     background-color: #fff;
+    text-decoration: none;
+    color: #212121;
 }
 .entrarGoogle:hover
 {

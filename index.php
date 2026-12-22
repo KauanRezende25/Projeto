@@ -12,6 +12,7 @@
 <body>
     <div class="corpo-total">
             <?php
+                session_start();
                 include_once('./view/link.php');
                 include_once('./template/header2.php');
                 include_once('./template/util2.php');

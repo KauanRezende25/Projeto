@@ -13,6 +13,11 @@
 
     $userinfo = $oauth->userinfo->get();
 
-    var_dump($userinfo);
+    session_start();
 
+    $_SESSION['email'] = $userinfo->email;
+    $_SESSION['nome'] = $userinfo->name;
+
+    header("Location: ../index.php");
+    exit;
 ?>

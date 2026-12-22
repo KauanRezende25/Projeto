@@ -60,3 +60,11 @@
     margin-top: -1rem;
     margin-bottom: 0rem;
 }
+@media (max-width: 620px)
+{
+    .botaoescolher
+    {
+        width: 10rem;
+        font-size: .8rem;
+    }
+}
