@@ -13,8 +13,12 @@
 <body>
     <div class = "corpocadlog">
             <?php
-                include_once("./link.php");
-                include_once('../template/header.php');
+                /*include_once("./link.php");
+                include_once('../template/header2.php');*/
+                ini_set('display_errors', 1);
+                ini_set('display_startup_errors', 1);
+                error_reporting(E_ALL);
+                require_once __DIR__ . '/../config/google.php';
             ?>
             <main class="main">
                 <div class="total">
@@ -51,16 +55,16 @@
                             <p>Ou</p>
                             <div class="linha"></div>
                         </div>
-                        <button class="entrarGoogle">
-                            <img src="../image/google.png" alt="google" class="google" >
-                            Entrar com o Google
-                        </button>
                     </form>        
+                    <a class="entrarGoogle" href="<?= $url ?>">
+                        <img src="../image/google.png" alt="google" class="google" >
+                        Entrar com o Google
+                    </a>
                 </div>
             </main>
             <script src="../js/login.js"></script>
             <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-            <?php include_once(ROOT_PATH . "template/footer.php")?>
+            <?php //include_once(ROOT_PATH . "template/footer.php")?>
     </div>
 </body>
 </html>

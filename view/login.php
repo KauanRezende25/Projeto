@@ -17,7 +17,7 @@
             ?>
 
             <main class="main">
-                <div class="total">
+                <div class="total_login">
                     <img class="logo" src="../image/logo.png" alt="logo">
                     <div class="cadastro">
                         <p>Não tem uma conta?</p> <a href="../view/cadastro.php">Cadastre-se aqui</a>
@@ -50,7 +50,7 @@
             </main>
             <script src="../js/login.js"></script>
             <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-            <?php include_once(ROOT_PATH . "template/footer.php")?>
+            <?php //include_once(ROOT_PATH . "template/footer.php")?>
     </div>
 </body>
 </html>

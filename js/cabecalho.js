@@ -36,17 +36,21 @@ window.addEventListener('resize', () => {
 const botaoHamburguer = document.querySelector('#botao-hamburguer');
 const menu = document.querySelector('#menu-mobile');
 
-botaoHamburguer.addEventListener('click', () => {
-    // Liga/Desliga a classe 'ativo' no menu
-    menu.classList.toggle('ativo');
+if (botaoHamburguer && menu) {
+    botaoHamburguer.addEventListener('click', () => {
+        // Liga/Desliga a classe 'ativo' no menu
+        menu.classList.toggle('ativo');
 
-    // Troca o ícone entre as listrinhas e o X de fechar
-    const icone = botaoHamburguer.querySelector('i');
-    if (menu.classList.contains('ativo')) {
-        icone.classList.remove('bi-list');
-        icone.classList.add('bi-x');
-    } else {
-        icone.classList.remove('bi-x');
-        icone.classList.add('bi-list');
-    }
-});
+        // Troca o ícone entre as listrinhas e o X de fechar
+        const icone = botaoHamburguer.querySelector('i');
+        if (icone) {
+            if (menu.classList.contains('ativo')) {
+                icone.classList.remove('bi-list');
+                icone.classList.add('bi-x');
+            } else {
+                icone.classList.remove('bi-x');
+                icone.classList.add('bi-list');
+            }
+        }
+    });
+}
